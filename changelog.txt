@@ -1,0 +1,11 @@
+== Changelog History ==
+
+= 2.2.0 =
+* Added one-click Upgrade to Pro and Manage Subscription actions powered by the Clickably API + Polar.sh.
+* Switched Monthly Usage display to percentage-only indicator and updated External Services disclosure.
+
+= 2.1.1 =
+* Added WordPress.org `readme.txt`, `Text Domain` (`clickably-ai-featured-image-optimizer`), `Requires at least: 6.2`, and `Requires PHP: 7.4`.
+
+= 2.1.0 =
+* Added clean uninstall cleanup in `uninstall.php` and local script bundling.
